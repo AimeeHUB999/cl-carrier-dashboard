@@ -6548,6 +6548,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#F0F2F5;color:#1A1A2
     <input type="text" id="contact-search" placeholder="Search contacts..." oninput="filterContacts()">
     <select id="contact-carrier-filter" onchange="filterContacts()">
       <option value="">All Carriers</option>
+      <option value="KK">K&amp;K Insurance Group</option>
       <option value="AmTrust-WC">AmTrust — Complex Accounts / Excess Self-Insured WC</option>
       <option value="Striker-Auto">Striker Insurance Services (Commercial Auto)</option>
       <option value="RiskPoint-DOL">Risk Point — Dealer Open Lot</option>
@@ -8644,6 +8645,10 @@ function filterCards() {
 // ─────────────────────────────────────────────────────────────
 var colorClasses = ['av-blue','av-green','av-purple','av-amber','av-rose','av-teal'];
 var defaultContacts = [
+  {id:244,name:'Jade McQuinn',role:'Underwriting Specialist II',carrier:'KK',email:'Jade.McQuinn@kandkinsurance.com',phone:'Toll Free 800.426.2889',notes:'K&K Insurance Group, Inc. | 1690 Broadway, Building 19, Suite 110, Fort Wayne, IN 46802 | Fax 260.459.5105'},
+  {id:245,name:'Travis Walker',role:'',carrier:'KK',email:'travis.walker@kandkinsurance.com',phone:'',notes:'K&K Insurance Group, Inc. | Title not provided'},
+  {id:246,name:'Lori Rice',role:'',carrier:'KK',email:'lori.rice@kandkinsurance.com',phone:'',notes:'K&K Insurance Group, Inc. | Title not provided'},
+  {id:247,name:'K&K Recreation Team',role:'New Business / Submissions',carrier:'KK',email:'KK.Recreation@kandkinsurance.com',phone:'',notes:'K&K Insurance Group, Inc. | Shared team inbox, not a named individual'},
   {id:224,name:'Brandy Weber',role:'Underwriter III',carrier:'Striker-Auto',email:'bweber@strikerinsurance.com',phone:'469-310-9141 (Direct)',notes:'Striker Insurance Services (Redstone Underwriters, LLC) | 14001 Dallas Pkwy, Suite 700, Dallas, TX 75240 | HUB\'s designated underwriter, confirmed by Aimee (11/4/26)'},
   {id:221,name:'Lori Tilsley',role:'Complex Accounts Unit Submission Contact',carrier:'AmTrust-WC',email:'Lori.Tilsley@amtrustgroup.com',phone:'863.978.9098',notes:"AmTrust Financial Services | Complex Accounts Unit | Workers' Compensation. Submit through the AmTrust agent portal or your main WC new business underwriter, who forwards the account to Lori."},
   {id:222,name:'Laurie Buffington',role:'VP, National Marketing Manager',carrier:'AmTrust-WC',email:'Laurie.Buffington@amtrustgroup.com',phone:'941.376.0554',notes:"AmTrust Financial Services | Excess Self-Insured Workers' Compensation. Submissions also accepted at AlternativeWC@amtrustgroup.com. Phone number per Aimee's internal note; the Excess WC brochure (MKT6617) instead lists 941.346.0554 \u2014 unconfirmed which is correct."},
