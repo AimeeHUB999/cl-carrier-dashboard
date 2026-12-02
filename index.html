@@ -470,6 +470,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#F0F2F5;color:#1A1A2
       <div class="cl-selects">
         <select id="cl-carrier-sel">
           <option value="">— Carrier —</option>
+          <option>KingsCover Underwriters — Church Property</option>
           <option>Striker Insurance Services (Commercial Auto)</option>
           <option>Risk Point — Dealer Open Lot</option>
           <option>Jupiter Risk Services (JupiterHab)</option>
@@ -5886,6 +5887,38 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#F0F2F5;color:#1A1A2
       </div>
     </div>
 
+    <!-- KINGSCOVER UNDERWRITERS — CHURCH PROPERTY -->
+    <div class="card" data-types="property" data-text="kingscover underwriters church property insurance exclusive managing general agency MGA houses of worship religious institutions wind pairing ICAT florida joisted masonry construction built since 1990 developing appetite emerging program alex lovorn vice president marketing business development dallas texas risk theory">
+      <div class="card-header">
+        <div>
+          <div class="carrier-name">KingsCover Underwriters</div>
+          <div class="carrier-sub">Exclusive Church Property MGA | Wind Pairing w/ ICAT (FL) | Program Still Developing</div>
+        </div>
+        <span class="carrier-badge badge-property">Church Property — Exclusive MGA</span>
+      </div>
+      <div class="card-body">
+        <div class="section-lbl">What They Write</div>
+        <div class="tags">
+          <span class="tag strong">Churches / Houses of Worship — Property Only</span>
+        </div>
+        <div class="note">Positioned by KingsCover as an exclusive MGA targeting church property risks directly — per Christian, most of the market already reaches ICAT paper broadly, but this program is specific to KingsCover's own church book.</div>
+        <div class="section-lbl">Florida Wind Pairing</div>
+        <div class="note">KingsCover has begun pairing wind quotes with their Florida property business through ICAT — newly available (previously not offered in Florida). To use it, simply indicate in the submission that you'd like wind quoted as well; KingsCover's underwriting team will quote it alongside property.</div>
+        <div class="section-lbl">Appetite</div>
+        <div class="note">Formal appetite guidelines are still being finalized by KingsCover. Contact Alex Lovorn directly for current guidance on a specific risk before submitting.</div>
+        <div class="divider"></div>
+        <div class="section-lbl">Submission Requirements</div>
+        <div class="note">Not yet provided by KingsCover — confirm current submission process and requirements directly with Alex Lovorn before sending a file.</div>
+        <div class="divider"></div>
+        <div class="section-lbl">Contacts</div>
+        <div class="tags">
+          <span class="tag contact">Alex Lovorn — VP, Marketing &amp; Business Development — 205-839-2145 — alovorn@kingscover.com</span>
+        </div>
+        <div class="note" style="margin-top:4px;">14001 Dallas Pkwy., Ste. 700, Dallas, TX 75240</div>
+        <a href="#" onclick="jumpToContact('KingsCover-Church');return false;" class="contact-link">View contact in Contacts tab &rarr;</a>
+      </div>
+    </div>
+
     <!-- USLI NONPROFIT SOCIAL & HUMAN SERVICES -->
     <div class="card" data-types="bop,liability,mgmt,property" data-text="USLI nonprofit social human services community programs youth support educational behavioral health wellness counseling developmental disabled special needs supportive residential living community centers senior activity soup kitchens thrift stores at-risk youth big brother big sister leadership mentoring after school tutoring GED language halfway house homeless shelter abused adult sober living group homes vocational mental health counseling referral abuse molestation directors officers employment practices errors omissions general liability umbrella crime property inland marine assault battery host liquor hired non-owned auto special events business resource center background check BRC">
       <div class="card-header">
@@ -6548,6 +6581,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#F0F2F5;color:#1A1A2
     <input type="text" id="contact-search" placeholder="Search contacts..." oninput="filterContacts()">
     <select id="contact-carrier-filter" onchange="filterContacts()">
       <option value="">All Carriers</option>
+      <option value="KingsCover-Church">KingsCover Underwriters — Church Property</option>
       <option value="KK">K&amp;K Insurance Group</option>
       <option value="AmTrust-WC">AmTrust — Complex Accounts / Excess Self-Insured WC</option>
       <option value="Striker-Auto">Striker Insurance Services (Commercial Auto)</option>
@@ -6993,6 +7027,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#F0F2F5;color:#1A1A2
     <div class="form-group"><label>Role / Title</label><input type="text" id="f-role" placeholder="e.g. Underwriter, BDM"></div>
     <div class="form-group"><label>Carrier</label>
       <select id="f-carrier">
+        <option value="KingsCover-Church">KingsCover Underwriters — Church Property</option>
         <option value="AmTrust-WC">AmTrust — Complex Accounts / Excess Self-Insured WC</option>
         <option value="Striker-Auto">Striker Insurance Services (Commercial Auto)</option>
         <option value="RiskPoint-DOL">Risk Point — Dealer Open Lot</option>
@@ -7102,6 +7137,19 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#F0F2F5;color:#1A1A2
 // DATA: Card metadata (updated dates, checklists, initial notes)
 // ─────────────────────────────────────────────────────────────
 var cardMeta = {
+  'KingsCover-Church': {
+    updated: '2026-12-02',
+    checklist: [
+      "KingsCover's office address (14001 Dallas Pkwy., Ste. 700, Dallas, TX 75240) is identical to the address shared by Risk Point, Jupiter Risk Services, and Striker Insurance Services elsewhere on this dashboard, all tagged as \"Risk Theory\" family brands; Alex Lovorn's title (VP, Marketing & Business Development) also matches the title pattern used for Risk Theory contacts on those cards. Not independently confirmed as a Risk Theory affiliate — Aimee does not currently know whether this is a coincidence (e.g. shared office suite) or an undisclosed family relationship. Flag to Aimee if this is later confirmed, since it would affect how this card should be cross-referenced.",
+      "Per Christian, KingsCover is an exclusive MGA that HUB doesn't typically write with because the broader market already has access to ICAT directly — this program is specifically the church-focused entry point to KingsCover's own book. Not independently verified beyond Christian's description.",
+      "Program is property-only per Aimee's direction (12/2/26); whether KingsCover offers other lines for churches is unconfirmed.",
+      "The Florida wind-pairing with ICAT is newly available (per Aimee, it was previously not offered in Florida); the underlying carrier/paper behind KingsCover's own property line, and whether ICAT's wind piece is admitted, non-admitted, or E&S, were not stated by Alex and are unconfirmed.",
+      "Alex's email states appetite restrictions are still being worked out: buildings built since 1990 and Joisted Masonry-or-better construction have \"looked fantastic\" against competitors based on early quote volume, but this is explicitly preliminary, not a finalized underwriting guideline. Per Aimee's direction (12/2/26), this is kept here rather than stated as firm appetite on the visible card; confirm formal parameters with Alex before using this to screen submissions.",
+      "No submission requirements, application, or portal/website were provided by Alex — only an invitation to send submissions directly to him. kingscover.com is not confirmed as the company's website (only inferred from the alovorn@kingscover.com email domain) and is deliberately not shown as a portal link until verified.",
+      "No AM Best rating or underlying carrier name given for KingsCover's own property paper. Confirm with Alex before quoting."
+    ],
+    note: "KingsCover Underwriters is an exclusive church-focused property MGA, sourced from a direct email and signature from Alex Lovorn (VP, Marketing & Business Development) as of 12/2/26, relayed by Christian. KingsCover has recently begun pairing wind quotes with their Florida property business through ICAT (a new development; previously not offered in FL) — request wind quoting directly within the submission. Property only for now, per Aimee's direction (12/2/26). See checklist for the unconfirmed Risk Theory address overlap, the still-developing appetite guidance, and the unconfirmed paper/rating/website."
+  },
   'AmTrust-WC': {
     updated: '2026-11-03',
     checklist: ["AM Best A- XV rating is stated at the AmTrust Financial Services holding-company level (per the Excess Self-Insured WC brochure, MKT6617); not independently confirmed as applying specifically to Wesco Insurance Company, the paper named for the Excess Self-Insured WC program. Confirm with AmTrust before quoting this rating as applying to the issuing entity.", "The Complex Accounts Unit brochure's own listed contact (Michael Carluccio, (603) 467-9616, michael.carluccio@amtrustgroup.com) was left off this card per Aimee's direction (11/3/26) in favor of Lori Tilsley, the South Florida-specific submission contact named in Aimee's internal note.", "The Excess Self-Insured WC brochure (MKT6617) also lists Seth Smith and Vanessa Annunziata as named contacts; per Aimee's direction (11/3/26) only Laurie Buffington is loaded as the contact for this card.", "Laurie Buffington's phone number conflicts across sources: the Excess Self-Insured WC brochure (MKT6617) lists 941.346.0554, while Aimee's internal note lists 941.376.0554. Per Aimee's direction (11/3/26), the card and contact entry use the number from her note (941.376.0554); confirm which is correct with AmTrust.", "Complex Accounts Unit premium guidance ('generally greater than $500K') comes from the MKT6645 brochure, while submission routing (portal or main WC new business underwriter, forwarded to Lori Tilsley) comes from Aimee's internal note; the two have not been cross-verified against each other with AmTrust.", "AmTrust also underwrites workers' compensation elsewhere in this dashboard through program/affinity relationships; per Aimee's direction (11/3/26) this card is not cross-referenced to those and stands alone for AmTrust's direct Complex Accounts / Excess Self-Insured WC departments."],
@@ -8018,6 +8066,7 @@ function getMetaKey(card) {
   if (t.includes('Zurich')) return 'Zurich';
   if (t.includes('Risk Point')) return 'RiskPoint-DOL';
   if (t.includes('Jupiter Risk Services')) return 'Jupiter-Hab';
+  if (t.includes('KingsCover')) return 'KingsCover-Church';
   if (t.includes('AmTrust')) return 'AmTrust-WC';
   if (t.includes('Striker')) return 'Striker-Auto';
   if (t.includes('Tradesman')) return 'Tradesman-GL';
@@ -8507,7 +8556,7 @@ var finderRules = {
   worship: {
     gl:       [{key:'PHLY-CP',match:'great',why:'PHLY — religious organizations/churches (8661, 8351, 8211, 8221) in Commercial Package appetite; top FL niche class'},{key:'USLI-Worship',match:'great',why:'Purpose-built USLI package for houses of worship — all faiths and denominations, new ventures accepted, no premises limitation (outreach/events/retreats covered), up to 40,000 sq ft, includes Pastoral Professional Liability and Abuse & Molestation'},{key:'USLI',match:'good',why:'General USLI nonprofit package also covers houses of worship and charitable orgs'},{key:'Chubb-Small',match:'good',why:'Charitable foundations and religious institutions in appetite'},{key:'Beazley',match:'good',why:'DWP is a strong cross-sell — fills deadly weapon gap for congregations and large gatherings'},{key:'TravelersSelect',match:'good',why:'Places of Worship (all faiths) named Just Right class in Religious & Cultural Organizations segment'}],
     mgmt:     [{key:'USLI-Worship',match:'great',why:'D&O and EPLI available in the USLI Houses of Worship package'},{key:'Distinguished',match:'good',why:'Executive Lines D&O/EPL for nonprofits including religious organizations — E&S mindset for hard-to-place boards'},{key:'USLI',match:'good',why:'Nonprofit D&O available for religious orgs under $2M revenue'}],
-    property: [{key:'USLI-Worship',match:'great',why:'Property up to $3M TIV — building must be constructed within last 75 years, roof replaced within last 25 years; coastal TIV up to $1M'},{key:'Nationwide',match:'good',why:'Commercial property for office/service occupancies'},{key:'XPT',match:'good',why:'For hard-to-place or high-value church properties — any occupancy considered'}],
+    property: [{key:'USLI-Worship',match:'great',why:'Property up to $3M TIV — building must be constructed within last 75 years, roof replaced within last 25 years; coastal TIV up to $1M'},{key:'KingsCover-Church',match:'good',why:'Exclusive church-focused property MGA now pairing wind quotes with ICAT in Florida; formal appetite still being finalized by KingsCover — confirm specifics with Alex Lovorn'},{key:'Nationwide',match:'good',why:'Commercial property for office/service occupancies'},{key:'XPT',match:'good',why:'For hard-to-place or high-value church properties — any occupancy considered'}],
     professional: [{key:'USLI-Worship',match:'great',why:'Pastoral Professional Liability and Abuse & Molestation bundled into the GL package — no separate application needed'}]
   },
   hospitality: {
@@ -8694,6 +8743,7 @@ function filterCards() {
 // ─────────────────────────────────────────────────────────────
 var colorClasses = ['av-blue','av-green','av-purple','av-amber','av-rose','av-teal'];
 var defaultContacts = [
+  {id:251,name:'Alex Lovorn',role:'Vice President, Marketing & Business Development',carrier:'KingsCover-Church',email:'alovorn@kingscover.com',phone:'205-839-2145',notes:'KingsCover Underwriters | 14001 Dallas Pkwy., Ste. 700, Dallas, TX 75240 | Exclusive church property MGA; shares an address with Risk Theory family brands elsewhere on this dashboard (Risk Point, Jupiter Risk Services, Striker) — relationship unconfirmed. Added per Aimee\'s direction (12/2/26).'},
   {id:244,name:'Jade McQuinn',role:'Underwriting Specialist II',carrier:'KK',email:'Jade.McQuinn@kandkinsurance.com',phone:'Toll Free 800.426.2889',notes:'K&K Insurance Group, Inc. | 1690 Broadway, Building 19, Suite 110, Fort Wayne, IN 46802 | Fax 260.459.5105'},
   {id:245,name:'Travis Walker',role:'',carrier:'KK',email:'travis.walker@kandkinsurance.com',phone:'',notes:'K&K Insurance Group, Inc. | Title not provided'},
   {id:246,name:'Lori Rice',role:'',carrier:'KK',email:'lori.rice@kandkinsurance.com',phone:'',notes:'K&K Insurance Group, Inc. | Title not provided'},
@@ -9097,6 +9147,7 @@ document.getElementById('modal').addEventListener('click', function(e){ if(e.tar
 // AM BEST RATINGS
 // ─────────────────────────────────────────────────────────────
 var carrierRatings = {
+  'KingsCover-Church': {rating:'NR', label:'Not stated by KingsCover — underlying property paper and AM Best rating not confirmed', source:''},
   'AmTrust-WC': {rating:'A-', label:'A- XV (Excellent), AmTrust Financial Services (holding-company level; not confirmed specific to Wesco Insurance Company, the paper used for Excess Self-Insured WC)', source:'A.M. Best (per AmTrust Excess Self-Insured WC brochure)'},
   'Striker-Auto': {rating:'A-', label:'Program carrier rated A- VIII (excellent), admitted and non-admitted paper available \u2014 specific carrier not named in source materials', source:'Striker Program Summary / Marketing Slick'},
   'RiskPoint-DOL': {rating:'A-', label:'A- VIII (Excellent), Non-Admitted', source:'Risk Point Dealer Open Lot sell sheet'},
@@ -9217,6 +9268,11 @@ function addRatingBadge(card, key) {
 // EMAIL TEMPLATES
 // ─────────────────────────────────────────────────────────────
 var emailTemplates = {
+  'KingsCover-Church': {
+    to: 'alovorn@kingscover.com',
+    subject: 'New Submission — Church Property — [Named Insured]',
+    body: "Hi Alex,\n\nPlease find a new church property submission for your review.\n\nNamed Insured: [Named Insured]\nLocation(s): [Address, City, State, ZIP]\nYear Built: [Year]\nConstruction Type: [Construction]\nTIV: $[Amount]\nTarget Effective Date: [Date]\nExpiring/Target Premium: $[Amount]\nWind Quote Requested (FL only): [Yes/No]\n\nSubmission requirements weren't itemized in what we have on file — please let us know what you need to begin reviewing this file.\n\nThank you,\n[Your Name]\nHUB International"
+  },
   'AmTrust-WC': {
     to: 'AlternativeWC@amtrustgroup.com',
     cc: 'Laurie.Buffington@amtrustgroup.com',
