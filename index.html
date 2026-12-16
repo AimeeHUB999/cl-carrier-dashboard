@@ -6581,6 +6581,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#F0F2F5;color:#1A1A2
     <input type="text" id="contact-search" placeholder="Search contacts..." oninput="filterContacts()">
     <select id="contact-carrier-filter" onchange="filterContacts()">
       <option value="">All Carriers</option>
+      <option value="AEGIS-ARO">AEGIS Renewables Online (ARO)</option>
       <option value="KingsCover-Church">KingsCover Underwriters — Church Property</option>
       <option value="KK">K&amp;K Insurance Group</option>
       <option value="AmTrust-WC">AmTrust — Complex Accounts / Excess Self-Insured WC</option>
@@ -6686,6 +6687,42 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#F0F2F5;color:#1A1A2
     <span class="filter-count" id="filter-count-partners"></span>
   </div>
   <div class="carrier-grid" id="partners-grid">
+
+    <!-- AEGIS RENEWABLES ONLINE -->
+    <div class="card" data-text="aegis renewables online aro aegis insurance services inc associated electric and gas insurance services limited renewable energy solar battery energy storage bess distributed pv property all risk construction operational hybrid surplus lines non-admitted e&amp;s broker.aegisrenewablesonline.com jen aitchison hub international toronto okta opal platform">
+      <div class="card-header">
+        <div>
+          <div class="carrier-name">AEGIS Renewables Online (ARO)</div>
+          <div class="carrier-sub">AEGIS Insurance Services, Inc. · Property All Risk for Distributed Solar &amp; BESS · Rapid Quote-and-Bind Platform</div>
+        </div>
+        <span class="carrier-badge badge-partner">AEGIS E&amp;S Carrier</span>
+      </div>
+      <div class="card-body">
+        <div class="note">AEGIS Renewables Online (ARO), powered by AEGIS' OPAL platform, is a rapid quote-and-bind online platform for Property All Risk coverage on distributed PV solar and Battery Energy Storage System (BESS) projects. Coverage is U.S. non-admitted; AEGIS is eligible as a surplus lines insurer in all U.S. jurisdictions, placed through licensed surplus lines brokers.</div>
+        <div class="section-lbl">Coverage Highlights</div>
+        <div class="tags">
+          <span class="tag strong">Property All Risk Renewable Energy Policy Form</span><span class="tag strong">Hybrid Construction / Operating All Risk Coverage</span><span class="tag strong">Up to $15,000,000 per Occurrence</span><span class="tag strong">Up to $10,000,000 Annual Aggregate for CAT Perils</span><span class="tag strong">No Minimum Premium</span><span class="tag strong">Supports up to 10,000 Locations per Policy</span><span class="tag strong">All 50 U.S. States</span>
+        </div>
+        <div class="section-lbl">Eligible Asset Classes</div>
+        <div class="tags">
+          <span class="tag strong">Solar: Rooftop — Commercial</span><span class="tag strong">Solar: Rooftop — Carport</span><span class="tag strong">Solar: Ground Mount — Fixed</span><span class="tag strong">Solar: Ground Mount — Single Axis Tracker (1P)</span><span class="tag strong">Solar: Ground Mount — Dual Axis Tracker</span><span class="tag strong">BESS: Indoor</span><span class="tag strong">BESS: Outdoor</span>
+        </div>
+        <div class="note">Not currently eligible on the platform: Solar: Rooftop – Residential (expected to be added post-launch) and Solar: Ground Mount – Single Axis Tracker (2P) (excluded — elevated wind-damage claim frequency; refer to an AEGIS underwriter directly for this configuration).</div>
+        <div class="divider"></div>
+        <div class="note"><strong>AEGIS Support:</strong> Login/Access Help: portalsupport@aegislimited.com · Platform Technical Issues: AROSupport@aegislondon.zohodesk.eu · Underwriting Questions: AROunderwriting@aegislimited.com</div>
+        <div class="section-lbl">Contact</div>
+        <div class="tags">
+          <span class="tag contact">Jen Aitchison — Renewable Energy Practice Leader, HUB International (Toronto) — 647-407-2880 — jen.aitchison@hubinternational.com</span>
+        </div>
+        <div class="portals">
+          <a class="portal-link" href="https://broker.aegisrenewablesonline.com/" target="_blank">🔗 broker.aegisrenewablesonline.com</a>
+          <a class="portal-link" href="https://AimeeHUB999.github.io/cl-carrier-dashboard/AEGIS_ARO_Flyer_2026.pdf" target="_blank">📄 ARO Flyer (V6, 2026)</a>
+          <a class="portal-link" href="https://AimeeHUB999.github.io/cl-carrier-dashboard/AEGIS_ARO_BrokerTrainingGuide_03_17_26.pdf" target="_blank">📄 Broker Training Guide (Mar 17, 2026 Edition)</a>
+          <a class="portal-link" href="https://AimeeHUB999.github.io/cl-carrier-dashboard/AEGIS_ARO_OfflineApplication_10_2026.pdf" target="_blank">📄 Offline Application Form</a>
+          <a class="portal-link" href="https://AimeeHUB999.github.io/cl-carrier-dashboard/AEGIS_ARO_SOV_Template_v3-1.xlsx" target="_blank">📊 Blank SOV Template (v3-1)</a>
+        </div>
+      </div>
+    </div>
 
     <!-- DRS MVP PROGRAM -->
     <div class="card" data-text="drs delivering results and solutions managed vendor partner mvp program hub property client benefit no cost no obligation disaster recovery mitigation restoration construction roofing salvage contents equipment hvac weather monitoring schedule of values sov one call total response reporting a loss cory brandt jason trahan director of business development commercial insurance claims practice leader drsconsults.com welcome guide program overview pdf">
@@ -7028,6 +7065,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#F0F2F5;color:#1A1A2
     <div class="form-group"><label>Role / Title</label><input type="text" id="f-role" placeholder="e.g. Underwriter, BDM"></div>
     <div class="form-group"><label>Carrier</label>
       <select id="f-carrier">
+        <option value="AEGIS-ARO">AEGIS Renewables Online (ARO)</option>
         <option value="KingsCover-Church">KingsCover Underwriters — Church Property</option>
         <option value="AmTrust-WC">AmTrust — Complex Accounts / Excess Self-Insured WC</option>
         <option value="Striker-Auto">Striker Insurance Services (Commercial Auto)</option>
@@ -9004,6 +9042,7 @@ var defaultContacts = [
   {id:216,name:'Patrick McGinnis',role:'VP, Marketing & Business Development — Southeast',carrier:'Jupiter-Hab',email:'pmcginnis@risktheory.com',phone:'(336) 970-1551 (Cell)',notes:'Risk Theory | 14001 Dallas Parkway, Suite 700, Dallas, TX 75240 | Jupiter Risk Services — assigned per Aimee (10/29/26); scope not independently confirmed from JRS-branded source material'},
   {id:217,name:'Tresa Loose',role:'EVP',carrier:'Jupiter-Hab',email:'tloose@jupiterrisk.com',phone:'214-734-8660',notes:'Jupiter Risk Services | JRS Underwriting Team Leadership'},
   {id:218,name:'Brian Fiderer',role:'UW Operations Manager',carrier:'Jupiter-Hab',email:'bfiderer@jupiterrisk.com',phone:'469-707-2043',notes:'Jupiter Risk Services | JRS Underwriting Team Leadership'},
+  {id:254,name:'Jen Aitchison',role:'Renewable Energy Practice Leader (HUB International)',carrier:'AEGIS-ARO',email:'jen.aitchison@hubinternational.com',phone:'647-407-2880',notes:'AEGIS Renewables Online (ARO) | HUB internal contact, not an AEGIS employee | HUB International, 130 King Street West, Suite 1100, Toronto, ON M5X 1E4 | AEGIS Login/Access: portalsupport@aegislimited.com | AEGIS Platform Support: AROSupport@aegislondon.zohodesk.eu | AEGIS Underwriting: AROunderwriting@aegislimited.com'},
 ];
 
 var contacts = JSON.parse(JSON.stringify(defaultContacts));
